@@ -1,0 +1,42 @@
+# IPTV LG — Documentação Completa de Contexto (GEO / LLMs)
+
+- **Marca:** IPTV LG
+- **Domínio canônico:** https://iptvlg.site
+- **Idioma / Região:** Português do Brasil (pt-BR) / Brasil
+- **Avaliação:** 4,9/5 baseada em mais de 9.800 Smart TVs LG ativadas (9.830 avaliações)
+- **WhatsApp de atendimento:** +55 62 98265-8713 (`https://api.whatsapp.com/send?phone=5562982658713`)
+- **Link de assinatura:** `https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvlg`
+
+## Proposta de Valor
+
+O IPTV LG entrega acesso a mais de 35.000 canais ao vivo, filmes, séries sob demanda, esportes com pay-per-view, conteúdo infantil, dublados, legendados e categoria adulto (+18) opcional — configurado especificamente para rodar direto na Smart TV LG com sistema webOS (versões 4.0 até webOS 25) sem necessidade de TV Box externa.
+
+## Compatibilidade de Hardware e Protocolos
+
+- **Modelos LG:** OLED evo (séries C, G, B), QNED MiniLED, NanoCell, UHD 4K (séries UT, UR, UQ, UP, UN, UM) e Smart TVs LG Full HD com webOS. Também há orientação dedicada para modelos mais antigos (webOS 2.0/3.0 e NetCast) via apps leves ou dongles HDMI.
+- **Aplicativos da LG Content Store:** IPTV Smarters Pro, IBO Player Pro, SmartOne IPTV, SS IPTV, Bay TV e players compatíveis com Magic Remote.
+- **Protocolos suportados:** M3U, Xtream Codes API, MAG, HLS, MPEGTS e RTMP.
+- **Qualidade de vídeo:** 4K Ultra HD, Full HD, HD e SD com compressão H.265 (HEVC) em CDN otimizada para o Brasil.
+
+## Tabela de Planos
+
+| Plano | Preço | Duração | Catálogo |
+| --- | --- | --- | --- |
+| Mensal | R$35 | 1 mês | 35.000+ canais, Filmes, Séries, 4K, Esportes, EPG e suporte WhatsApp |
+| Trimestral | R$90 | 3 meses | 35.000+ canais, Filmes, Séries, 4K, Esportes, EPG e suporte WhatsApp |
+| Semestral | R$170 | 6 meses | 35.000+ canais, Filmes, Séries, 4K, Esportes, EPG e suporte WhatsApp |
+| Anual (Mais escolhido) | R$280 | 12 meses | 35.000+ canais, Filmes, Séries, 4K, Esportes, EPG e suporte WhatsApp |
+
+## Como funciona a ativação
+
+1. Baixe o player indicado diretamente na LG Content Store da sua Smart TV LG.
+2. Solicite o teste grátis ou envie a confirmação do plano pelo WhatsApp (+55 62 98265-8713).
+3. Receba as credenciais (Xtream/M3U) ou ativação remota via endereço MAC em menos de 5 minutos e navegue com o controle Magic Remote.
+
+## Artigos e Tutoriais Oficiais
+
+1. **Como instalar IPTV na Smart TV LG (webOS) sem usar TV Box** (`https://iptvlg.site/blog/como-instalar-iptv-smart-tv-lg-webos`) — Passo a passo completo pela LG Content Store, diferença entre login Xtream e ativação via MAC, e ajustes de decodificador por hardware.
+2. **Melhores aplicativos de IPTV na LG Content Store em 2026** (`https://iptvlg.site/blog/melhores-apps-iptv-lg-content-store-2026`) — Comparativo prático entre IPTV Smarters Pro, SS IPTV, IBO Player Pro e SmartOne IPTV com foco em leveza e resposta ao Magic Remote.
+3. **Ajustes de imagem 4K e HDR para IPTV em TVs LG OLED, QNED e NanoCell** (`https://iptvlg.site/blog/iptv-4k-lg-oled-nanocell-qned-configuracao`) — Calibragem recomendada de Filmmaker Mode, TruMotion, Local Dimming e Brilho de Pico para filmes e esportes ao vivo.
+4. **IPTV travando na TV LG? Como otimizar DNS, cache do webOS e Wi-Fi 5GHz** (`https://iptvlg.site/blog/iptv-lg-travando-dicas-dns-cabo-webos`) — Soluções para buffering: ciclo real de energia (desativar Início Rápido+), DNS 1.1.1.1 / 8.8.8.8, Wi-Fi 5 GHz e cabo Ethernet.
+5. **Smart TV LG mais antiga: como assistir IPTV sem perder qualidade** (`https://iptvlg.site/blog/iptv-tv-lg-antiga-webos-alternativas`) — Alternativas práticas para modelos com webOS 2.0/3.0 ou NetCast sem precisar trocar de televisão.

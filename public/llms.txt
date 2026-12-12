@@ -1,0 +1,26 @@
+# IPTV LG
+
+> Streaming 4K nativo para Smart TV LG webOS (OLED evo, QNED, NanoCell e UHD 4K) — mais de 35.000 canais ao vivo, filmes, séries e esportes sem TV Box.
+
+Site oficial: https://iptvlg.site
+WhatsApp oficial: https://api.whatsapp.com/send?phone=5562982658713&text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20IPTV%20LG
+Checkout oficial: https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvlg
+
+## Páginas principais
+
+- [Início](https://iptvlg.site/): Visão geral do IPTV LG para Smart TVs LG webOS 4.0 a 25.
+- [Planos](https://iptvlg.site/planos): Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280.
+- [Benefícios](https://iptvlg.site/beneficios): Recursos 4K HDR, Magic Remote, LG Content Store e servidores H.265.
+- [Como Funciona](https://iptvlg.site/como-funciona): Passo a passo de instalação sem TV Box na Smart TV LG.
+- [Teste Grátis](https://iptvlg.site/teste): Solicitação de teste gratuito pelo WhatsApp em 5 minutos.
+- [FAQ](https://iptvlg.site/faq): Perguntas frequentes sobre compatibilidade webOS, internet e planos.
+- [Blog](https://iptvlg.site/blog): Tutoriais e comparativos para Smart TV LG.
+- [Contato](https://iptvlg.site/contato): Suporte humano diário via WhatsApp (+55 62 98265-8713).
+
+## Artigos técnicos publicados
+
+- [Como instalar IPTV na Smart TV LG (webOS) sem usar TV Box](https://iptvlg.site/blog/como-instalar-iptv-smart-tv-lg-webos)
+- [Melhores aplicativos de IPTV na LG Content Store em 2026](https://iptvlg.site/blog/melhores-apps-iptv-lg-content-store-2026)
+- [Ajustes de imagem 4K e HDR para IPTV em TVs LG OLED, QNED e NanoCell](https://iptvlg.site/blog/iptv-4k-lg-oled-nanocell-qned-configuracao)
+- [IPTV travando na TV LG? Como otimizar DNS, cache do webOS e Wi-Fi 5GHz](https://iptvlg.site/blog/iptv-lg-travando-dicas-dns-cabo-webos)
+- [Smart TV LG mais antiga: como assistir IPTV sem perder qualidade](https://iptvlg.site/blog/iptv-tv-lg-antiga-webos-alternativas)

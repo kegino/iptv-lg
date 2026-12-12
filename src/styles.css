@@ -1,0 +1,142 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 8px);
+  --radius-2xl: calc(var(--radius) + 12px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-gold: var(--gold);
+
+  --shadow-glow: 0 20px 55px -18px rgba(225, 29, 72, 0.45);
+  --shadow-card: 0 18px 48px -24px rgba(0, 0, 0, 0.85);
+}
+
+/* Deep Burgundy-Graphite & LG Crimson Dark Mode */
+:root {
+  --radius: 0.5rem;
+
+  --background: #0F090C;
+  --foreground: #FAF7F8;
+
+  --card: #1A1015;
+  --card-foreground: #FAF7F8;
+
+  --popover: #160D11;
+  --popover-foreground: #FAF7F8;
+
+  /* LG signature crimson-magenta primary */
+  --primary: #E11D48;
+  --primary-foreground: #FAF7F8;
+
+  --secondary: #26141C;
+  --secondary-foreground: #FAF7F8;
+
+  --muted: #221319;
+  --muted-foreground: #B8A3AC;
+
+  /* Warm rose accent */
+  --accent: #FB7185;
+  --accent-foreground: #14080D;
+
+  --destructive: #EF4444;
+  --destructive-foreground: #FAF7F8;
+
+  --border: rgba(225, 29, 72, 0.22);
+  --input: rgba(225, 29, 72, 0.28);
+  --ring: rgba(225, 29, 72, 0.55);
+
+  --whatsapp: #22C55E;
+  --whatsapp-foreground: #052010;
+  --gold: #F59E0B;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    background-color: #0F090C;
+  }
+  body {
+    background-color: var(--color-background);
+    background-image:
+      radial-gradient(ellipse 80% 45% at 50% -10%, rgba(225, 29, 72, 0.14), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 100% 25%, rgba(251, 113, 133, 0.06), transparent 65%);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: rgba(225, 29, 72, 0.55);
+    color: #FAF7F8;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 82rem;
+}
+
+@utility velvet-card {
+  background: linear-gradient(180deg, rgba(32, 18, 25, 0.94) 0%, rgba(26, 16, 21, 0.98) 100%);
+  border: 1px solid rgba(225, 29, 72, 0.22);
+  box-shadow: 0 18px 48px -24px rgba(0, 0, 0, 0.85);
+}
+
+@utility crimson-panel {
+  background: linear-gradient(160deg, rgba(38, 15, 26, 0.88) 0%, rgba(18, 9, 14, 0.92) 100%);
+  backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(225, 29, 72, 0.34);
+  box-shadow: 0 24px 64px -22px rgba(225, 29, 72, 0.32), inset 0 1px 0 rgba(251, 113, 133, 0.18);
+}
+
+@utility gradient-text {
+  background: linear-gradient(125deg, #E11D48 0%, #FB7185 55%, #FECDD3 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
