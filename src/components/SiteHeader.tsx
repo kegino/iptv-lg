@@ -49,7 +49,7 @@ export function SiteHeader() {
             width={36}
             height={36}
             decoding="async"
-            className="size-9 rounded-full ring-1 ring-rose-500/50 shadow-[0_0_18px_rgba(225,29,72,0.45)]"
+            className="size-9 ring-rose-500/50 shadow-[0_0_18px_rgba(225,29,72,0.45)] transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="flex flex-col leading-none">
             <span className="text-foreground">IPTV LG</span>

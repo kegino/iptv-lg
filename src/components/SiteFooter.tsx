@@ -18,7 +18,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-full ring-1 ring-rose-500/45"
+              className="size-9 ring-rose-500/45 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>IPTV LG</span>
           </div>
